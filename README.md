@@ -2,6 +2,8 @@
 
 A Java web version of the code-breaking game, built with Servlets, JSP and MySQL.
 
+> **Historical example · 2018.** The setup below describes the original toolchain. Use an isolated local environment for this project.
+
 <p>
   <a href="https://buymeacoffee.com/lucky_1uck">
     <img src="https://img.shields.io/badge/Support_the_project-FFDD00?style=for-the-badge&amp;logo=buymeacoffee&amp;logoColor=black" alt="Support the project" width="260" height="40">
@@ -42,13 +44,3 @@ a migration rather than a direct WAR deployment.
 | [servlets](src/main/java/main/servlets) | Game and authentication requests |
 | [dao](src/main/java/main/dao) | MySQL connections and user persistence |
 | [webapp](src/main/webapp) | JSP screens and servlet configuration |
-
-## ☕ Support the project
-
-If this project helps you learn or build, you can support its development.
-
-<p>
-  <a href="https://buymeacoffee.com/lucky_1uck">
-    <img src="https://img.shields.io/badge/Support_the_project-FFDD00?style=for-the-badge&amp;logo=buymeacoffee&amp;logoColor=black" alt="Support the project" width="260" height="40">
-  </a>
-</p>
