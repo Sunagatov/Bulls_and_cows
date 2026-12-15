@@ -1,14 +1,36 @@
-# Bulls and Cows
+<div align="center">
+  <h1>Bulls and Cows</h1>
+  <p><strong>🔢 Guess a four-digit code and use the score from each attempt to narrow the search.</strong></p>
+  <p>
+    <a href="#how-it-works">🎮 Scoring</a> ·
+    <a href="#local-setup">🚀 Local setup</a> ·
+    <a href="#code-map">🗂️ Code map</a> ·
+    <a href="https://github.com/Sunagatov/Bulls_and_cows/issues">🐛 Issues</a>
+  </p>
+  <p>
+    <a href="pom.xml"><img alt="Java Servlets" src="https://img.shields.io/badge/Java_Servlets-B45309?style=flat-square"></a>
+    <a href="pom.xml"><img alt="MySQL" src="https://img.shields.io/badge/MySQL-245CA6?style=flat-square"></a>
+  </p>
+  <p>
+    <a href="https://buymeacoffee.com/lucky_1uck">
+      <img src="https://img.shields.io/badge/Support_the_project-FFDD00?style=for-the-badge&amp;logo=buymeacoffee&amp;logoColor=black" alt="Support the project" width="260" height="40">
+    </a>
+  </p>
+</div>
 
-A Java web version of the code-breaking game, built with Servlets, JSP and MySQL.
+> 🕰️ **2018 project.** The instructions use the original toolchain. Use an isolated local environment.
 
-> **Historical example · 2018.** The setup below describes the original toolchain. Use an isolated local environment for this project.
+## 🎯 Score a guess
 
-<p>
-  <a href="https://buymeacoffee.com/lucky_1uck">
-    <img src="https://img.shields.io/badge/Support_the_project-FFDD00?style=for-the-badge&amp;logo=buymeacoffee&amp;logoColor=black" alt="Support the project" width="260" height="40">
-  </a>
-</p>
+Suppose the secret is `4271` and the guess is `4719`.
+
+| Digit | Result | Reason |
+| --- | --- | --- |
+| 4 | 🟢 Bull | Correct digit in the first position |
+| 7 and 1 | 🟡 Two cows | Both occur elsewhere in the code |
+| 9 | No point | The code contains no 9 |
+
+That gives **1 bull and 2 cows**. [The game logic](src/main/java/main/models/Game.java) calculates both counts and stores them in an [attempt](src/main/java/main/models/Attempt.java). Four bulls win the round.
 
 ## How it works
 
