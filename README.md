@@ -12,6 +12,9 @@
     <a href="pom.xml"><img alt="MySQL" src="https://img.shields.io/badge/MySQL-245CA6?style=flat-square"></a>
   </p>
   <p>
+    <a href="https://github.com/Sunagatov/Bulls_and_cows/releases/latest"><img src="https://img.shields.io/github/v/release/Sunagatov/Bulls_and_cows?style=flat-square&amp;logo=github&amp;label=Release" alt="Latest release"></a>
+  </p>
+  <p>
     <a href="https://buymeacoffee.com/lucky_1uck">
       <img src="https://img.shields.io/badge/Support_the_project-FFDD00?style=for-the-badge&amp;logo=buymeacoffee&amp;logoColor=black" alt="Support the project" width="260" height="40">
     </a>
@@ -19,6 +22,14 @@
 </div>
 
 > 🕰️ **2018 project.** The instructions use the original toolchain. Use an isolated local environment.
+
+<a name="release-files"></a>
+
+## 📦 Release downloads
+
+[Download the WAR](https://github.com/Sunagatov/Bulls_and_cows/releases/download/v2026.12.15/Bulls_and_cows-2026.12.15.war) · [Release notes](https://github.com/Sunagatov/Bulls_and_cows/releases/latest) · [SHA256SUMS](https://github.com/Sunagatov/Bulls_and_cows/releases/download/v2026.12.15/SHA256SUMS)
+
+Prepare a local MySQL database using `mysqlDatabaseScript.txt`. This release reads `JDBC_URL`, `JDBC_USER` and `JDBC_PASSWORD` at runtime. Rename the archive to `Bulls_and_cows.war` and deploy to a javax.servlet server such as Tomcat 9.
 
 ## 🎯 Score a guess
 
