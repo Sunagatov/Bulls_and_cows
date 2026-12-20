@@ -20,7 +20,9 @@ class ConnectionManager {
             }
             try {
                 dbConnection = DriverManager.getConnection(
-                        "jdbc:mysql://localhost:3306/bulls_and_cows?useUnicode=true&useJDBCCompliantTimezoneShift=true&useSSL=false&useLegacyDatetimeCode=false&serverTimezone=UTC", "root", "root");
+                        System.getenv("JDBC_URL"),
+                        System.getenv("JDBC_USER"),
+                        System.getenv("JDBC_PASSWORD"));
             } catch (SQLException e) {
                 e.printStackTrace();
             }
